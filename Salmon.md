@@ -40,3 +40,11 @@ Create another analysis script.
       --threads 4
 
 We use one nodes and 4 cores and each task's estimated time is 20 min. 
+
+Index file is from ../../../raw_data/salmon_transcripts_index \
+
+Lib is IU
+
+Single pair so use -r
+
+Output name is names without .fastq and add _quant
