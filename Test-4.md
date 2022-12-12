@@ -1,1 +1,2 @@
-Log into isaac pli27@login.isaac.utk.edu
+Log into isaac 
+ssh pli27@login.isaac.utk.edu
