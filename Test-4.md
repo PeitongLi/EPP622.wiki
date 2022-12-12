@@ -1,1 +1,1 @@
-Fastqc file
+Log into isaac pli27@login.isaac.utk.edu
