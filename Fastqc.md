@@ -16,6 +16,7 @@ Create an analysis script. Open fastqc.qsh
 module load fastqc
 
 fastqc *fastq`
+
 Run fastqc to check quality of RNAseq.
 `sbatch fastqc.qsh`
 
